@@ -1,28 +1,30 @@
 class Wf < Formula
-  desc "WaveFunc Radio terminal UI — decentralized internet radio on Nostr"
-  homepage "https://wavefunc.live"
-  version "0.2.6"
+  desc "Terminal UI client for WaveFunc Radio — 40,000+ live stations over Nostr"
+  homepage "https://wavefunc.live/apps"
+  version "0.2.7"
   license "MIT"
 
   depends_on "mpv"
 
   on_macos do
-    if Hardware::CPU.arm?
-      url "https://github.com/zeSchlausKwab/wavefunc/releases/download/v0.2.6/wf_0.2.6_darwin_arm64.tar.gz"
-      sha256 "a33f179541efa591a008b0c1c70dbe557561879dce62238a41855a2b93251b51"
-    else
-      url "https://github.com/zeSchlausKwab/wavefunc/releases/download/v0.2.6/wf_0.2.6_darwin_amd64.tar.gz"
-      sha256 "d99d32b9ab92421df68e0e4419155cff5a0f7eb121ed8ec73379ee9f1728e658"
+    on_arm do
+      url "https://github.com/zeSchlausKwab/wavefunc/releases/download/v0.2.7/wf_0.2.7_darwin_arm64.tar.gz"
+      sha256 "430ac3e4e1b603fb0c2ce959f04401ae4651c223f944870dbea5b7e967123afe"
+    end
+    on_intel do
+      url "https://github.com/zeSchlausKwab/wavefunc/releases/download/v0.2.7/wf_0.2.7_darwin_amd64.tar.gz"
+      sha256 "93cf213dd2f51aa478f9dfa93450bfc53cb8f83fe51a497455b68118214c4c8b"
     end
   end
 
   on_linux do
-    if Hardware::CPU.arm?
-      url "https://github.com/zeSchlausKwab/wavefunc/releases/download/v0.2.6/wf_0.2.6_linux_arm64.tar.gz"
-      sha256 "c6407cb941697888ab89c59bd651d7333db0a8611bced5cfff1913f2bf2d5380"
-    else
-      url "https://github.com/zeSchlausKwab/wavefunc/releases/download/v0.2.6/wf_0.2.6_linux_amd64.tar.gz"
-      sha256 "2a0260ec9615ced19cc1e8fc363fdd44eac28a6c58f195d900a72fbecfc623b9"
+    on_arm do
+      url "https://github.com/zeSchlausKwab/wavefunc/releases/download/v0.2.7/wf_0.2.7_linux_arm64.tar.gz"
+      sha256 "5b3b2183c25f48e4487060acb9bbaae852a93d344f03c228a46ac7d744f6b8f4"
+    end
+    on_intel do
+      url "https://github.com/zeSchlausKwab/wavefunc/releases/download/v0.2.7/wf_0.2.7_linux_amd64.tar.gz"
+      sha256 "8d07dd7cb50c396db93d990701751d651397bbba8397fc93ee031c9efc4e4d09"
     end
   end
 
