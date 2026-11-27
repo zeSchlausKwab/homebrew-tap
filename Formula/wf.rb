@@ -1,28 +1,28 @@
 class Wf < Formula
   desc "WaveFunc Radio terminal UI — decentralized internet radio on Nostr"
   homepage "https://wavefunc.live"
-  version "0.2.5"
+  version "0.2.6"
   license "MIT"
 
   depends_on "mpv"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/zeSchlausKwab/wavefunc/releases/download/v0.2.5/wf_0.2.5_darwin_arm64.tar.gz"
-      sha256 "7fd156401a6713ec1b81c7f5ab134096d126fa6ed8134849f64f9963a6dfaf90"
+      url "https://github.com/zeSchlausKwab/wavefunc/releases/download/v0.2.6/wf_0.2.6_darwin_arm64.tar.gz"
+      sha256 "a33f179541efa591a008b0c1c70dbe557561879dce62238a41855a2b93251b51"
     else
-      url "https://github.com/zeSchlausKwab/wavefunc/releases/download/v0.2.5/wf_0.2.5_darwin_amd64.tar.gz"
-      sha256 "0a5b273fcbf915ea0e72345f3a34671da84d43fac9ce05e361e73a82829050a3"
+      url "https://github.com/zeSchlausKwab/wavefunc/releases/download/v0.2.6/wf_0.2.6_darwin_amd64.tar.gz"
+      sha256 "d99d32b9ab92421df68e0e4419155cff5a0f7eb121ed8ec73379ee9f1728e658"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/zeSchlausKwab/wavefunc/releases/download/v0.2.5/wf_0.2.5_linux_arm64.tar.gz"
-      sha256 "7d5ee20ad5426005c8aa82e7d0921ac0ff020b8008c4c9ab21d8fee1ebb0ad7f"
+      url "https://github.com/zeSchlausKwab/wavefunc/releases/download/v0.2.6/wf_0.2.6_linux_arm64.tar.gz"
+      sha256 "c6407cb941697888ab89c59bd651d7333db0a8611bced5cfff1913f2bf2d5380"
     else
-      url "https://github.com/zeSchlausKwab/wavefunc/releases/download/v0.2.5/wf_0.2.5_linux_amd64.tar.gz"
-      sha256 "0f62a6c5c6f74fc9ee487af850d1c18762a853f7d369c7fe2fd4e995a6b9bedb"
+      url "https://github.com/zeSchlausKwab/wavefunc/releases/download/v0.2.6/wf_0.2.6_linux_amd64.tar.gz"
+      sha256 "2a0260ec9615ced19cc1e8fc363fdd44eac28a6c58f195d900a72fbecfc623b9"
     end
   end
 
